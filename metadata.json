@@ -1,0 +1,5 @@
+{
+  "name": "NeuroMesh 3D",
+  "description": "A Single-Image to 3D Model generator utilizing Zero123++, TripoSR, and Gemini 2.5 Flash for scene analysis.",
+  "requestFramePermissions": []
+}
